@@ -1,0 +1,100 @@
+{
+	"projects": [
+		{
+			"id": 1,
+			"title": "Javascript Exercises",
+			"description": "This project displays the completion of three JavaScript exercises.",
+			"thumbnail_image": "assets/project1.png",
+			"date": "2026-02-02",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/03/GonzalezMichaelT_05_15_00_37/webroot/"
+		},
+		{
+			"id": 2,
+			"title": "Fill-in-the-Blank Quiz",
+			"description": "This project is a simple fill-in-the-blank quiz in the browser.",
+			"thumbnail_image": "assets/project2.png",
+			"date": "2026-02-09",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/04/GonzalezMichaelT_02_09_22_33/Webroot/"
+		},
+		{
+			"id": 3,
+			"title": "Point-and-Click Quiz",
+			"description": "This project is a simple browser-based multiple-choice quiz.",
+			"thumbnail_image": "assets/project3.png",
+			"date": "2026-03-01",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/05/GonzalezMichaelT_03_01_21_17/Webroot/"
+		},
+		{
+			"id": 4,
+			"title": "Drag-and-Drop Quiz",
+			"description": "This project is a simple drag-and-drop quiz in the browser.",
+			"thumbnail_image": "assets/project4.png",
+			"date": "2026-03-02",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/06/GonzalezMichaelT_03_02_21_36/Webroot/"
+		},
+		{
+			"id": 5,
+			"title": "Random Color On Click jQuery Plugin",
+			"description": "This project is a simple jQuery plugin that adds random colors to a website's text upon click.",
+			"thumbnail_image": "assets/project5.png",
+			"date": "2026-03-09",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/07/GonzalezMichaelT_03_09_22_21/webroot/"
+		},
+		{
+			"id": 6,
+			"title": "San Diego Biotech Map",
+			"description": "This project uses HTML, CSS, JavaScript, the Leaflet library, and OpenStreetMap tiles to show an interactive map centered on San Diego with a labeled center marker and five clickable biotech-company markers whose popups show company information and coordinates.",
+			"thumbnail_image": "assets/project6.png",
+			"date": "2026-03-16",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/08/GonzalezMichaelT_03_16_21_58/webroot/"
+		},
+		{
+			"id": 7,
+			"title": "Global Food Map",
+			"description": "This project is built with HTML, CSS, and JavaScript and uses Leaflet and Jawg tiles to create an interactive map. It loads food locations from a JSON file, shows them as markers with popups, and optionally pins your location via the Geolocation API.",
+			"thumbnail_image": "assets/project7.png",
+			"date": "2026-03-23",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/09/GonzalezMichaelT_03_23_23_27/webroot/"
+		},
+		{
+			"id": 8,
+			"title": "Emoji Pie Chart",
+			"description": "This project uses HTML, CSS, and JavaScript with fetch to load data from a JSON file, then draws a labeled pie chart on the HTML Canvas using each entry's percentage, fill color, stroke color, and emoji.",
+			"thumbnail_image": "assets/project8.png",
+			"date": "2026-04-06",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/11/GonzalezMichaelT_04_06_21_53/webroot/"
+		},
+		{
+			"id": 9,
+			"title": "Emoji Bar Chart",
+			"description": "This project loads emoji usage data from a JSON file and draws an interactive, responsive bar chart with HTML, CSS, and JavaScript using D3.js (v7) from a CDN, with hover tooltips and click-to-show details.",
+			"thumbnail_image": "assets/project9.png",
+			"date": "2026-04-13",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/12/GonzalezMichaelT_04_13_22_20/webroot/"
+		},
+		{
+			"id": 10,
+			"title": "Food Collector",
+			"description": "This project is a 2D platformer where the player moves and jumps with the arrow keys and collects food items while they avoid the enemies that appear after collecting each wave of food. It is built with HTML, CSS, and JavaScript using Phaser 3 (CDN) for rendering, Arcade physics, collisions, sprite animation, and keyboard input in the browser.",
+			"thumbnail_image": "assets/project10.png",
+			"date": "2026-04-20",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/13/GonzalezMichaelT_04_20_01_30/webroot/"
+		},
+		{
+			"id": 11,
+			"title": "Survival Game",
+			"description": "This project is a survival game where the player moves with WASD and receives powerups by auto-shooting waves of enemies. It is built with HTML, CSS, and JavaScript using Phaser 3 (CDN) for rendering, physics, input, and timers in the browser.",
+			"thumbnail_image": "assets/project11.png",
+			"date": "2026-04-27",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/14/GonzalezMichaelT_04_27_23_53/webroot/"
+		},
+		{
+			"id": 12,
+			"title": "Class Projects Portfolio",
+			"description": "This is a Class Projects Portfolio web app that loads my CS50C projects from data.json and shows them one at a time in a swipeable carousel, with a thumbnail, title, date, description, and a link to each live project. It's built with React (JSX via Babel in the browser), jQuery for data and carousel positioning, Hammer.js for touch swipes, Bootstrap for responsive layout, and custom CSS so the image and text areas scale with the viewport.",
+			"thumbnail_image": "assets/project12.png",
+			"date": "2026-05-14",
+			"online_url": "https://srjcstudentsites.org/2026-spring/cs50c/16/GonzalezMichaelT_05_15_00_42/webroot/"
+		}
+	]
+}
